@@ -7,7 +7,13 @@
 <meta name="description" content="Beehive El Nido is a new inn on Real Street, El Nido, Palawan. Spotless rooms with balconies facing the limestone cliffs, breakfast included, two minutes from the island tour boats.">
 <meta property="og:title" content="Beehive El Nido">
 <meta property="og:description" content="A new inn on Real Street, one minute from El Nido Beach. Breakfast included. Book direct.">
-<meta property="og:image" content="img/hero.jpg">
+<meta property="og:image" content="https://beehive-elnido.pages.dev/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://beehive-elnido.pages.dev/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="img/hero.webp">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +24,7 @@
 
 <p class="sample-note">Sample website by <a href="https://trellisguild.com" target="_blank" rel="noopener">Trellis</a>, made for Beehive El Nido</p>
 
-<header class="nav">
+<header class="nav is-over" id="nav">
   <a href="#top" class="logo" aria-label="Beehive El Nido, back to top">
     <img src="img/logo-mark.png" alt="" width="40" height="35">
     <span class="logo-word">Beehive<small>El Nido</small></span>
@@ -36,14 +42,17 @@
 <main id="top">
 
   <section class="hero">
-    <img class="hero-img" src="img/hero.jpg" alt="The second-floor balcony at Beehive, looking out at El Nido's limestone cliffs" fetchpriority="high">
+    <img class="hero-img" src="img/hero.webp" alt="The second-floor balcony at Beehive, looking out at El Nido's limestone cliffs" fetchpriority="high">
     <div class="hero-text">
       <h1>Wake up to the cliffs of El&nbsp;Nido.</h1>
       <p>A new inn on Real Street, one minute from the beach and two from the island tour boats. Breakfast is on us.</p>
-      <div class="hero-actions">
-        <a href="#book" class="btn btn-honey">Check your dates</a>
-        <a href="tel:+639060795912" class="hero-call">or call 0906 079 5912</a>
-      </div>
+      <form class="quick" id="quickForm" aria-label="Check availability">
+        <label>Check-in<input type="date" name="checkin" required></label>
+        <label>Check-out<input type="date" name="checkout" required></label>
+        <label>Guests<select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 or more</option></select></label>
+        <button type="submit" class="btn btn-honey">Check availability</button>
+      </form>
+      <a href="tel:+639060795912" class="hero-call">Prefer to talk? Call 0906 079 5912</a>
     </div>
     <p class="hero-rating"><b>4.7</b> out of 5 from 60 Google reviews</p>
   </section>
@@ -58,7 +67,7 @@
   <section class="intro">
     <p class="intro-lead">Beehive opened in 2025 on the busiest street in El&nbsp;Nido town, and somehow it's still quiet. The rooms are new and kept spotless, most open onto a long balcony facing the karst, and the front desk will book your island tour before you've unpacked.</p>
     <figure class="intro-fig">
-      <img src="img/breakfast.jpg" alt="Breakfast at Beehive: rice, eggs, longganisa, fruit and coffee" loading="lazy">
+      <img src="img/breakfast.webp" alt="Breakfast at Beehive: rice, eggs, longganisa, fruit and coffee" loading="lazy">
       <figcaption>Breakfast is served 7 to 9 every morning.</figcaption>
     </figure>
   </section>
@@ -69,8 +78,8 @@
 
     <article class="room">
       <div class="room-media">
-        <img src="img/queen.jpg" alt="Queen room with warm lamps and orange pillows" loading="lazy">
-        <img src="img/balcony2.jpg" alt="The balcony outside the upper-floor rooms" loading="lazy">
+        <img src="img/queen.webp" alt="Queen room with warm lamps and orange pillows" loading="lazy">
+        <img src="img/balcony2.webp" alt="The balcony outside the upper-floor rooms" loading="lazy">
       </div>
       <div class="room-text">
         <h3>Queen Room with Balcony</h3>
@@ -86,8 +95,8 @@
 
     <article class="room room-flip">
       <div class="room-media">
-        <img src="img/twin.jpg" alt="Room with a double bed and a single bed" loading="lazy">
-        <img src="img/bath.jpg" alt="Bathroom with a round lit mirror and glass shower" loading="lazy">
+        <img src="img/twin.webp" alt="Room with a double bed and a single bed" loading="lazy">
+        <img src="img/bath.webp" alt="Bathroom with a round lit mirror and glass shower" loading="lazy">
       </div>
       <div class="room-text">
         <h3>Double or Twin Room</h3>
@@ -103,8 +112,8 @@
 
     <article class="room">
       <div class="room-media">
-        <img src="img/family.jpg" alt="Ground-floor family room with two beds and a sliding wooden door" loading="lazy">
-        <img src="img/bath2.jpg" alt="Ground-floor bathroom" loading="lazy">
+        <img src="img/family.webp" alt="Ground-floor family room with two beds and a sliding wooden door" loading="lazy">
+        <img src="img/bath2.webp" alt="Ground-floor bathroom" loading="lazy">
       </div>
       <div class="room-text">
         <h3>Family Room</h3>
@@ -133,25 +142,25 @@
     </svg>
     <div class="inside-head">
       <h2 id="insideTitle" class="section-title">Inside the hive</h2>
-      <p>Photos from Beehive's own listing.</p>
+      <p>Tap a photo to see it full size.</p>
     </div>
     <div class="comb">
       <div class="comb-row">
-        <div class="cell"><img src="img/view.jpg" alt="Cliff view from the balcony" loading="lazy"></div>
-        <div class="cell"><img src="img/double.jpg" alt="Double room with soft cove lighting" loading="lazy"></div>
-        <div class="cell"><img src="img/karst.jpg" alt="Limestone cliff above Real Street" loading="lazy"></div>
-        <div class="cell"><img src="img/kettle.jpg" alt="Kettle, cups and bottled water in the room" loading="lazy"></div>
+        <div class="cell"><img src="img/view.webp" alt="Cliff view from the balcony" loading="lazy"></div>
+        <div class="cell"><img src="img/double.webp" alt="Double room with soft cove lighting" loading="lazy"></div>
+        <div class="cell"><img src="img/karst.webp" alt="Limestone cliff above Real Street" loading="lazy"></div>
+        <div class="cell"><img src="img/kettle.webp" alt="Kettle, cups and bottled water in the room" loading="lazy"></div>
       </div>
       <div class="comb-row">
-        <div class="cell"><img src="img/balcony.jpg" alt="Balcony at sunset" loading="lazy"></div>
-        <div class="cell drip"><img src="img/queen2.jpg" alt="Queen room at night" loading="lazy"></div>
-        <div class="cell"><img src="img/balcony3.jpg" alt="Balcony railing and the town below the cliffs" loading="lazy"></div>
+        <div class="cell"><img src="img/balcony.webp" alt="Balcony at sunset" loading="lazy"></div>
+        <div class="cell drip"><img src="img/queen2.webp" alt="Queen room at night" loading="lazy"></div>
+        <div class="cell"><img src="img/balcony3.webp" alt="Balcony railing and the town below the cliffs" loading="lazy"></div>
       </div>
       <div class="comb-row">
-        <div class="cell drip"><img src="img/room9.jpg" alt="Room with a yellow pendant lamp" loading="lazy"></div>
-        <div class="cell"><img src="img/double2.jpg" alt="Double room with framed prints" loading="lazy"></div>
-        <div class="cell drip"><img src="img/breakfast.jpg" alt="Breakfast plate" loading="lazy"></div>
-        <div class="cell"><img src="img/bath.jpg" alt="Bathroom" loading="lazy"></div>
+        <div class="cell drip"><img src="img/room9.webp" alt="Room with a yellow pendant lamp" loading="lazy"></div>
+        <div class="cell"><img src="img/double2.webp" alt="Double room with framed prints" loading="lazy"></div>
+        <div class="cell drip"><img src="img/breakfast.webp" alt="Breakfast plate" loading="lazy"></div>
+        <div class="cell"><img src="img/bath.webp" alt="Bathroom" loading="lazy"></div>
       </div>
     </div>
   </section>
@@ -263,6 +272,14 @@
   </div>
   <p class="foot-credit">Sample website by <a href="https://trellisguild.com" target="_blank" rel="noopener">Trellis</a>. Photos and reviews from Beehive El Nido's Google listing.</p>
 </footer>
+
+<dialog class="viewer" id="viewer" aria-label="Photo viewer">
+  <img id="viewerImg" alt="">
+  <p class="viewer-cap" id="viewerCap"></p>
+  <button class="viewer-btn viewer-close" id="viewerClose" aria-label="Close photo">×</button>
+  <button class="viewer-btn viewer-prev" id="viewerPrev" aria-label="Previous photo">‹</button>
+  <button class="viewer-btn viewer-next" id="viewerNext" aria-label="Next photo">›</button>
+</dialog>
 
 <a href="#book" class="mobile-book">Book direct</a>
 
