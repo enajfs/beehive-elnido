@@ -20,7 +20,9 @@ a { color: inherit; }
 :focus-visible { outline: 2px solid var(--honey-deep); outline-offset: 3px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-h1, h2, h3, blockquote, .intro-lead { font-family: var(--display); font-weight: 400; }
+h1, h2, h3 { font-family: var(--display); font-weight: 500; font-optical-sizing: none; font-variation-settings: 'opsz' 28; }
+.hero h1 { font-weight: 400; font-variation-settings: 'opsz' 60; }
+blockquote, .intro-lead { font-family: var(--body); }
 .section-title { font-size: clamp(2.4rem, 5.5vw, 4.2rem); line-height: 1; letter-spacing: -0.02em; }
 .section-sub { max-width: 52ch; color: var(--ink-soft); margin-top: 18px; }
 
@@ -59,7 +61,7 @@ h1, h2, h3, blockquote, .intro-lead { font-family: var(--display); font-weight: 
 .hero-call { color: #fff; text-decoration: underline; text-underline-offset: 5px; text-decoration-color: rgba(255,255,255,.5); }
 .hero-call:hover { text-decoration-color: var(--honey); }
 .hero-rating { position: absolute; z-index: 1; right: var(--pad); bottom: clamp(48px, 9vh, 96px); font-size: .9rem; color: rgba(255,255,255,.85); text-align: right; max-width: 12em; line-height: 1.35; }
-.hero-rating b { display: block; font-family: var(--display); font-weight: 400; font-size: 3.4rem; line-height: 1; color: var(--honey); margin-bottom: 6px; }
+.hero-rating b { display: block; font-family: var(--display); font-weight: 500; font-size: 3.4rem; line-height: 1; color: var(--honey); margin-bottom: 6px; }
 
 /* load sequence (the one motion moment) */
 @media (prefers-reduced-motion: no-preference) {
@@ -79,7 +81,7 @@ h1, h2, h3, blockquote, .intro-lead { font-family: var(--display); font-weight: 
 
 /* intro */
 .intro { display: grid; grid-template-columns: 1.5fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: end; padding: clamp(80px, 12vw, 160px) var(--pad); }
-.intro-lead { font-size: clamp(1.6rem, 3vw, 2.5rem); line-height: 1.28; letter-spacing: -0.01em; max-width: 30ch; }
+.intro-lead { font-size: clamp(1.45rem, 2.6vw, 2.1rem); font-weight: 400; line-height: 1.38; letter-spacing: -0.015em; max-width: 34ch; }
 .intro-fig img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .intro-fig figcaption { font-size: .88rem; color: var(--ink-soft); margin-top: 12px; }
 
@@ -120,10 +122,10 @@ h1, h2, h3, blockquote, .intro-lead { font-family: var(--display); font-weight: 
 
 /* reviews */
 .reviews { background: var(--stone); padding: clamp(80px, 10vw, 140px) var(--pad); }
-.quote-main blockquote { font-size: clamp(1.9rem, 4.2vw, 3.6rem); line-height: 1.15; letter-spacing: -0.015em; max-width: 24ch; }
+.quote-main blockquote { font-size: clamp(1.6rem, 3.4vw, 2.8rem); font-weight: 500; line-height: 1.22; letter-spacing: -0.025em; max-width: 26ch; }
 .quote-main figcaption { margin-top: 22px; color: var(--ink-soft); }
 .quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 4vw, 56px); margin-top: clamp(56px, 7vw, 96px); padding-top: 32px; border-top: 1px solid var(--line); }
-.quotes blockquote { font-size: 1.25rem; line-height: 1.4; margin-bottom: 14px; }
+.quotes blockquote { font-size: 1.12rem; line-height: 1.5; margin-bottom: 14px; }
 .quotes figcaption { font-size: .9rem; color: var(--ink-soft); }
 .reviews-score { margin-top: 48px; font-size: .95rem; color: var(--ink-soft); }
 .reviews-score b { font-family: var(--display); font-weight: 400; font-size: 1.6rem; color: var(--ink); margin-right: 4px; }
