@@ -3,249 +3,257 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Beehive El Nido | Inn steps from El Nido Beach, Palawan</title>
-<meta name="description" content="Beehive El Nido is a new inn on Real Street, El Nido, Palawan. Clean rooms with balconies and mountain views, free breakfast, and a 2-minute walk to the island tour dock. Book direct.">
-<meta property="og:title" content="Beehive El Nido | Book direct">
-<meta property="og:description" content="Clean, modern rooms steps from El Nido Beach and the island tour dock. Free breakfast included.">
+<title>Beehive El Nido | Inn on Real Street, steps from El Nido Beach</title>
+<meta name="description" content="Beehive El Nido is a new inn on Real Street, El Nido, Palawan. Spotless rooms with balconies facing the limestone cliffs, breakfast included, two minutes from the island tour boats.">
+<meta property="og:title" content="Beehive El Nido">
+<meta property="og:description" content="A new inn on Real Street, one minute from El Nido Beach. Breakfast included. Book direct.">
 <meta property="og:image" content="img/hero.jpg">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='50,4 90,27 90,73 50,96 10,73 10,27' fill='%23E3A21A'/></svg>">
+<link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<div class="sample-bar">Sample website prepared by <a href="https://trellisguild.com" target="_blank" rel="noopener">Trellis</a> for Beehive El Nido</div>
+<p class="sample-note">Sample website by <a href="https://trellisguild.com" target="_blank" rel="noopener">Trellis</a>, made for Beehive El Nido</p>
 
-<header class="nav" id="nav">
-  <a href="#top" class="brand">
-    <svg class="hex" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27"/></svg>
-    <span>Beehive <em>El Nido</em></span>
+<header class="nav">
+  <a href="#top" class="logo" aria-label="Beehive El Nido, back to top">
+    <img src="img/logo-mark.png" alt="" width="40" height="35">
+    <span class="logo-word">Beehive<small>El Nido</small></span>
   </a>
-  <nav class="links" id="links">
+  <nav class="nav-links" id="navLinks" aria-label="Main">
     <a href="#rooms">Rooms</a>
+    <a href="#inside">Photos</a>
     <a href="#stay">Your stay</a>
-    <a href="#reviews">Reviews</a>
     <a href="#location">Location</a>
-    <a href="#book" class="btn btn-sm">Book direct</a>
+    <a href="#book" class="nav-cta">Book direct</a>
   </nav>
-  <button class="menu" id="menu" aria-label="Open menu"><span></span><span></span></button>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks"><span class="sr">Menu</span><i></i><i></i></button>
 </header>
 
 <main id="top">
 
-<section class="hero">
-  <img src="img/hero.jpg" alt="Beehive El Nido balcony overlooking the limestone cliffs of El Nido town" class="hero-img">
-  <div class="hero-shade"></div>
-  <div class="hero-content">
-    <p class="eyebrow">Real Street, El Nido, Palawan</p>
-    <h1>Your home base in the heart of El Nido</h1>
-    <p class="lede">A new, spotless inn one minute from the beach and two from the island tour dock. Wake up to the cliffs, have breakfast on us, then head out to the lagoons.</p>
-    <div class="hero-actions">
-      <a href="#book" class="btn">Check availability</a>
-      <a href="#rooms" class="btn btn-ghost">See the rooms</a>
-    </div>
-    <div class="rating">
-      <span class="stars" aria-hidden="true">★★★★★</span>
-      <strong>4.7</strong> on Google · 60 guest reviews
-    </div>
-  </div>
-</section>
-
-<section class="perks">
-  <div class="perk"><span class="perk-n">1 min</span><span>walk to El Nido Beach</span></div>
-  <div class="perk"><span class="perk-n">2 min</span><span>walk to the tour dock</span></div>
-  <div class="perk"><span class="perk-n">Free</span><span>breakfast every morning</span></div>
-  <div class="perk"><span class="perk-n">24/7</span><span>front desk</span></div>
-</section>
-
-<section class="intro wrap">
-  <div class="intro-text">
-    <p class="eyebrow dark">Welcome to Beehive</p>
-    <h2>Small inn, big welcome</h2>
-    <p>Beehive opened in 2025 on El Nido's main street, right where the town comes alive. Our rooms are new, quiet and kept very clean, and most open onto a long balcony facing the limestone cliffs.</p>
-    <p>Our team knows El Nido well. We'll help you book island hopping, store your bags after checkout, and point you to the best places to eat nearby. Guests keep telling us it feels like home.</p>
-  </div>
-  <div class="intro-photos">
-    <img src="img/balcony.jpg" alt="Long wooden balcony at sunset with cliff views" loading="lazy">
-    <img src="img/breakfast.jpg" alt="Free Filipino breakfast with rice, eggs and fruit" loading="lazy">
-  </div>
-</section>
-
-<section class="rooms" id="rooms">
-  <div class="wrap">
-    <p class="eyebrow dark">Rooms</p>
-    <h2>Rest easy after a day on the water</h2>
-    <p class="section-lede">Every room has air conditioning, a smart TV, fresh linens, a private bathroom with hot shower, and its own balcony or patio.</p>
-
-    <div class="room-grid">
-      <article class="room">
-        <div class="room-img"><img src="img/queen.jpg" alt="Queen room with warm lighting and wooden headboard" loading="lazy"></div>
-        <div class="room-body">
-          <h3>Queen Room with Balcony</h3>
-          <p class="room-meta">Sleeps 2 · 1 queen bed · Mountain view</p>
-          <p>Our most loved room. Step out to the balcony for morning coffee with the cliffs in front of you.</p>
-          <ul class="tags"><li>Balcony</li><li>Smart TV</li><li>In-room safe</li></ul>
-          <a href="#book" class="room-link" data-room="Queen Room with Balcony">Ask about this room →</a>
-        </div>
-      </article>
-
-      <article class="room">
-        <div class="room-img"><img src="img/twin.jpg" alt="Room with two beds and pendant lights" loading="lazy"></div>
-        <div class="room-body">
-          <h3>Double or Twin Room</h3>
-          <p class="room-meta">Sleeps 2 · 1 double or 2 single beds · Mountain view</p>
-          <p>Bright and roomy, great for friends travelling together or couples who like their space.</p>
-          <ul class="tags"><li>Non-smoking</li><li>Work desk</li><li>Fast WiFi</li></ul>
-          <a href="#book" class="room-link" data-room="Double or Twin Room">Ask about this room →</a>
-        </div>
-      </article>
-
-      <article class="room">
-        <div class="room-img"><img src="img/family.jpg" alt="Ground floor family room with two beds" loading="lazy"><span class="badge">Ground floor</span></div>
-        <div class="room-body">
-          <h3>Family Room</h3>
-          <p class="room-meta">Ground floor · 2 beds · Easy access</p>
-          <p>No stairs to climb with luggage or little ones. Kids stay free using existing beds, and extra beds are available.</p>
-          <ul class="tags"><li>Ground floor</li><li>Extra bed option</li><li>Big bathroom</li></ul>
-          <a href="#book" class="room-link" data-room="Family Room">Ask about this room →</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="gallery wrap" aria-label="Photo gallery">
-  <img src="img/view.jpg" alt="View of El Nido's cliffs from the inn" class="g-wide" loading="lazy">
-  <img src="img/bath.jpg" alt="Modern bathroom with round mirror and glass shower" loading="lazy">
-  <img src="img/double.jpg" alt="Double room with soft lighting" loading="lazy">
-  <img src="img/balcony3.jpg" alt="Balcony view over Real Street toward the cliffs" loading="lazy">
-  <img src="img/kettle.jpg" alt="Kettle, cups and water in the room" loading="lazy">
-</section>
-
-<section class="stay" id="stay">
-  <div class="wrap stay-grid">
-    <div>
-      <p class="eyebrow dark">Your stay</p>
-      <h2>Everything you need, nothing you don't</h2>
-      <div class="amenities">
-        <div class="amenity"><h4>Free breakfast</h4><p>Local Filipino breakfast daily, 7:00 to 9:00 AM.</p></div>
-        <div class="amenity"><h4>Island tour help</h4><p>We'll book Tours A to D for you and tell you which one fits your trip.</p></div>
-        <div class="amenity"><h4>Fast WiFi</h4><p>Free in every room and around the inn.</p></div>
-        <div class="amenity"><h4>Luggage storage</h4><p>Leave your bags with us after checkout and enjoy your last day.</p></div>
-        <div class="amenity"><h4>Free parking</h4><p>Limited spaces, first come, first served.</p></div>
-        <div class="amenity"><h4>ATM in front</h4><p>A BPI ATM is right across the inn, handy in a cash-heavy town.</p></div>
+  <section class="hero">
+    <img class="hero-img" src="img/hero.jpg" alt="The second-floor balcony at Beehive, looking out at El Nido's limestone cliffs" fetchpriority="high">
+    <div class="hero-text">
+      <h1>Wake up to the cliffs of El&nbsp;Nido.</h1>
+      <p>A new inn on Real Street, one minute from the beach and two from the island tour boats. Breakfast is on us.</p>
+      <div class="hero-actions">
+        <a href="#book" class="btn btn-honey">Check your dates</a>
+        <a href="tel:+639060795912" class="hero-call">or call 0906 079 5912</a>
       </div>
     </div>
-    <aside class="house">
-      <h3>Good to know</h3>
-      <dl>
-        <div><dt>Check-in</dt><dd>From 2:00 PM</dd></div>
-        <div><dt>Check-out</dt><dd>Before 12:00 noon</dd></div>
-        <div><dt>Breakfast</dt><dd>7:00 to 9:00 AM, included</dd></div>
-        <div><dt>Kids</dt><dd>Welcome, stay free using existing beds</dd></div>
-        <div><dt>Extra bed</dt><dd>₱700 per night</dd></div>
-        <div><dt>Pets</dt><dd>Sorry, not allowed</dd></div>
-        <div><dt>Airport</dt><dd>About 20 minutes by van or tricycle</dd></div>
-      </dl>
-    </aside>
-  </div>
-</section>
+    <p class="hero-rating"><b>4.7</b> out of 5 from 60 Google reviews</p>
+  </section>
 
-<section class="reviews" id="reviews">
-  <div class="wrap">
-    <p class="eyebrow dark">Guest reviews</p>
-    <h2>Rated 4.7 by 60 guests on Google</h2>
-    <div class="review-grid">
-      <figure class="review">
-        <blockquote>"Awesome place, quiet, clean, affordable, and new. The lady at the front desk was incredibly helpful and made sure we felt right at home."</blockquote>
-        <figcaption>Daniel MS <span>Google · ★★★★★</span></figcaption>
+  <ul class="facts" aria-label="Quick facts">
+    <li>1 minute to El Nido Beach</li>
+    <li>2 minutes to the tour boats</li>
+    <li>Breakfast included</li>
+    <li>Front desk open 24 hours</li>
+  </ul>
+
+  <section class="intro">
+    <p class="intro-lead">Beehive opened in 2025 on the busiest street in El&nbsp;Nido town, and somehow it's still quiet. The rooms are new and kept spotless, most open onto a long balcony facing the karst, and the front desk will book your island tour before you've unpacked.</p>
+    <figure class="intro-fig">
+      <img src="img/breakfast.jpg" alt="Breakfast at Beehive: rice, eggs, longganisa, fruit and coffee" loading="lazy">
+      <figcaption>Breakfast is served 7 to 9 every morning.</figcaption>
+    </figure>
+  </section>
+
+  <section class="rooms" id="rooms" aria-labelledby="roomsTitle">
+    <h2 id="roomsTitle" class="section-title">Rooms</h2>
+    <p class="section-sub">Every room has air conditioning, a smart TV, an in-room safe, Egyptian cotton sheets and a private bathroom with a hot shower.</p>
+
+    <article class="room">
+      <div class="room-media">
+        <img src="img/queen.jpg" alt="Queen room with warm lamps and orange pillows" loading="lazy">
+        <img src="img/balcony2.jpg" alt="The balcony outside the upper-floor rooms" loading="lazy">
+      </div>
+      <div class="room-text">
+        <h3>Queen Room with Balcony</h3>
+        <p>The one guests ask for. Open the door to the balcony and the cliffs are right there, best with your first coffee.</p>
+        <dl>
+          <div><dt>Sleeps</dt><dd>2</dd></div>
+          <div><dt>Bed</dt><dd>1 queen</dd></div>
+          <div><dt>View</dt><dd>Mountain, from the balcony</dd></div>
+        </dl>
+        <a href="#book" class="room-ask" data-room="Queen Room with Balcony">Ask about this room</a>
+      </div>
+    </article>
+
+    <article class="room room-flip">
+      <div class="room-media">
+        <img src="img/twin.jpg" alt="Room with a double bed and a single bed" loading="lazy">
+        <img src="img/bath.jpg" alt="Bathroom with a round lit mirror and glass shower" loading="lazy">
+      </div>
+      <div class="room-text">
+        <h3>Double or Twin Room</h3>
+        <p>Bright and roomy, with a desk for planning tomorrow's tour. Good for friends travelling together.</p>
+        <dl>
+          <div><dt>Sleeps</dt><dd>2</dd></div>
+          <div><dt>Beds</dt><dd>1 double, or 2 singles</dd></div>
+          <div><dt>View</dt><dd>Mountain</dd></div>
+        </dl>
+        <a href="#book" class="room-ask" data-room="Double or Twin Room">Ask about this room</a>
+      </div>
+    </article>
+
+    <article class="room">
+      <div class="room-media">
+        <img src="img/family.jpg" alt="Ground-floor family room with two beds and a sliding wooden door" loading="lazy">
+        <img src="img/bath2.jpg" alt="Ground-floor bathroom" loading="lazy">
+      </div>
+      <div class="room-text">
+        <h3>Family Room</h3>
+        <p>On the ground floor, so no stairs with luggage or little ones. Kids stay free in the existing beds.</p>
+        <dl>
+          <div><dt>Floor</dt><dd>Ground</dd></div>
+          <div><dt>Beds</dt><dd>2</dd></div>
+          <div><dt>Extra bed</dt><dd>₱700 a night</dd></div>
+        </dl>
+        <a href="#book" class="room-ask" data-room="Family Room">Ask about this room</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="inside" id="inside" aria-labelledby="insideTitle">
+    <div class="inside-head">
+      <h2 id="insideTitle" class="section-title">Inside the hive</h2>
+      <p>Photos from Beehive's own listing.</p>
+    </div>
+    <div class="comb">
+      <div class="comb-row">
+        <img src="img/view.jpg" alt="Cliff view from the balcony" loading="lazy">
+        <img src="img/double.jpg" alt="Double room with soft cove lighting" loading="lazy">
+        <img src="img/karst.jpg" alt="Limestone cliff above Real Street" loading="lazy">
+        <img src="img/kettle.jpg" alt="Kettle, cups and bottled water in the room" loading="lazy">
+      </div>
+      <div class="comb-row">
+        <img src="img/balcony.jpg" alt="Balcony at sunset" loading="lazy">
+        <img src="img/queen2.jpg" alt="Queen room at night" loading="lazy">
+        <img src="img/balcony3.jpg" alt="Balcony railing and the town below the cliffs" loading="lazy">
+      </div>
+      <div class="comb-row">
+        <img src="img/room9.jpg" alt="Room with a yellow pendant lamp" loading="lazy">
+        <img src="img/double2.jpg" alt="Double room with framed prints" loading="lazy">
+        <img src="img/breakfast.jpg" alt="Breakfast plate" loading="lazy">
+        <img src="img/bath.jpg" alt="Bathroom" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="stay" id="stay" aria-labelledby="stayTitle">
+    <h2 id="stayTitle" class="section-title">Your stay</h2>
+    <div class="stay-cols">
+      <div>
+        <h3>Included</h3>
+        <ul class="plain">
+          <li>Filipino breakfast, 7 to 9 AM</li>
+          <li>Fast WiFi in every room</li>
+          <li>Island tour booking at the front desk</li>
+          <li>Luggage storage after checkout</li>
+          <li>Free parking, limited spaces</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Good to know</h3>
+        <dl class="rules">
+          <div><dt>Check-in</dt><dd>From 2:00 PM</dd></div>
+          <div><dt>Check-out</dt><dd>By 12:00 noon</dd></div>
+          <div><dt>Kids</dt><dd>Free in existing beds</dd></div>
+          <div><dt>Pets</dt><dd>Not allowed</dd></div>
+          <div><dt>Cash</dt><dd>BPI ATM right in front</dd></div>
+          <div><dt>Airport</dt><dd>About 20 minutes by van</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" aria-labelledby="reviewsTitle">
+    <h2 id="reviewsTitle" class="sr">Guest reviews</h2>
+    <figure class="quote-main">
+      <blockquote>“Awesome place, quiet, clean, affordable, and new. The lady at the front desk was incredibly helpful and made sure we felt right at home.”</blockquote>
+      <figcaption>Daniel MS, on Google</figcaption>
+    </figure>
+    <div class="quotes">
+      <figure>
+        <blockquote>“Our room was so clean, breakfast was amazing, and staffs were so accommodating and very nice!”</blockquote>
+        <figcaption>Renz Nueva</figcaption>
       </figure>
-      <figure class="review">
-        <blockquote>"Our room was so clean, breakfast was amazing, and staffs were so accommodating and very nice! Would recommend :)"</blockquote>
-        <figcaption>Renz Nueva <span>Google · ★★★★★</span></figcaption>
+      <figure>
+        <blockquote>“Near town proper and very affordable for its price with delicious breakfast included. Babait pa ng mga staff!”</blockquote>
+        <figcaption>Junel</figcaption>
       </figure>
-      <figure class="review">
-        <blockquote>"Room was clean and semi hotel vibes. Near town proper and very affordable for its price with delicious breakfast included. Babait pa ng mga staff!"</blockquote>
-        <figcaption>Junel <span>Google · ★★★★★</span></figcaption>
-      </figure>
-      <figure class="review">
-        <blockquote>"Great location, close to the port. We chose this hotel because it was convenient for the island and beach tours."</blockquote>
-        <figcaption>Angel Stoyanov <span>Google · ★★★★★</span></figcaption>
+      <figure>
+        <blockquote>“Great location, close to the port. We chose this hotel because it was convenient for the island and beach tours.”</blockquote>
+        <figcaption>Angel Stoyanov</figcaption>
       </figure>
     </div>
-  </div>
-</section>
+    <p class="reviews-score"><b>4.7</b> out of 5 from 60 reviews on Google</p>
+  </section>
 
-<section class="location" id="location">
-  <div class="wrap loc-grid">
-    <div>
-      <p class="eyebrow dark">Location</p>
-      <h2>Everything is a short walk away</h2>
-      <p>Brgy. Buena Suerte, Real Street, El Nido, Palawan 5313</p>
-      <ul class="walks">
-        <li><span>El Nido Beach</span><b>1 min walk</b></li>
-        <li><span>Bacuit Bay</span><b>2 min walk</b></li>
-        <li><span>Island tour dock</span><b>2 min walk</b></li>
-        <li><span>St. Francis of Assisi Parish</span><b>3 min walk</b></li>
-        <li><span>Corong Corong Beach</span><b>5 min ride</b></li>
-        <li><span>El Nido Airport</span><b>20 min ride</b></li>
-      </ul>
-      <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=BEEHIVE+EL+NIDO+Real+St+El+Nido+Palawan" target="_blank" rel="noopener">Open in Google Maps</a>
+  <section class="location" id="location" aria-labelledby="locTitle">
+    <div class="loc-text">
+      <h2 id="locTitle" class="section-title">Where we are</h2>
+      <address>Real Street, Brgy. Buena Suerte<br>El Nido, Palawan 5313</address>
+      <table class="walks">
+        <caption class="sr">Travel times from Beehive</caption>
+        <tr><th scope="row">El Nido Beach</th><td>1 min walk</td></tr>
+        <tr><th scope="row">Island tour boats</th><td>2 min walk</td></tr>
+        <tr><th scope="row">Bacuit Bay</th><td>2 min walk</td></tr>
+        <tr><th scope="row">St. Francis of Assisi Parish</th><td>3 min walk</td></tr>
+        <tr><th scope="row">Corong Corong Beach</th><td>5 min ride</td></tr>
+        <tr><th scope="row">El Nido Airport</th><td>20 min ride</td></tr>
+      </table>
+      <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=BEEHIVE+EL+NIDO+Real+St+El+Nido+Palawan" target="_blank" rel="noopener">Get directions on Google Maps</a>
     </div>
     <div class="map">
-      <iframe title="Map to Beehive El Nido" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=11.179788,119.3875847&z=17&output=embed"></iframe>
+      <iframe title="Map showing Beehive El Nido on Real Street" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=11.179788,119.3875847&z=17&output=embed"></iframe>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="book" id="book">
-  <img src="img/balcony.jpg" alt="" class="book-bg" aria-hidden="true">
-  <div class="book-shade"></div>
-  <div class="wrap book-grid">
-    <div class="book-copy">
-      <p class="eyebrow">Book direct</p>
-      <h2>Message us for the best rate</h2>
-      <p>Booking with us directly means quick answers from our team and no third-party booking fees. Send your dates and we'll reply with available rooms and rates.</p>
-      <ul class="contact">
-        <li><span>Call or text</span><a href="tel:+639060795912">0906 079 5912</a></li>
-        <li><span>Email</span><a href="mailto:beehiveelnido@gmail.com">beehiveelnido@gmail.com</a></li>
-        <li><span>Facebook</span><a href="https://www.facebook.com/profile.php?id=61578414866323" target="_blank" rel="noopener">Beehive El Nido Inn</a></li>
-      </ul>
+  <section class="book" id="book" aria-labelledby="bookTitle">
+    <div class="book-text">
+      <h2 id="bookTitle" class="section-title">Book direct with us</h2>
+      <p>Send your dates and we'll reply with the rooms that are free and our direct rate. No booking site in between.</p>
+      <dl class="contact">
+        <div><dt>Call or text</dt><dd><a href="tel:+639060795912">0906 079 5912</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:beehiveelnido@gmail.com">beehiveelnido@gmail.com</a></dd></div>
+        <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/profile.php?id=61578414866323" target="_blank" rel="noopener">Beehive El Nido Inn</a></dd></div>
+      </dl>
     </div>
     <form class="book-form" id="bookForm">
-      <h3>Send an inquiry</h3>
-      <label>Name<input name="name" required placeholder="Juan Dela Cruz"></label>
-      <div class="row">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <div class="pair">
         <label>Check-in<input type="date" name="checkin" required></label>
         <label>Check-out<input type="date" name="checkout" required></label>
       </div>
-      <div class="row">
-        <label>Guests<select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></label>
+      <div class="pair">
+        <label>Guests<select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 or more</option></select></label>
         <label>Room<select name="room" id="roomSelect"><option>Any room</option><option>Queen Room with Balcony</option><option>Double or Twin Room</option><option>Family Room</option></select></label>
       </div>
-      <label>Message (optional)<textarea name="message" rows="3" placeholder="Arrival time, tour plans, special requests"></textarea></label>
-      <button type="submit" class="btn btn-full">Send inquiry by email</button>
-      <p class="form-note">Opens your email app with your details filled in.</p>
+      <label>Anything we should know?<textarea name="message" rows="3" placeholder="Arrival time, tour plans, requests"></textarea></label>
+      <button type="submit" class="btn btn-honey">Email my inquiry</button>
+      <p class="form-hint">This opens your email app with your details filled in.</p>
     </form>
-  </div>
-</section>
+  </section>
 
 </main>
 
 <footer class="footer">
-  <div class="wrap foot-grid">
-    <div class="brand foot-brand">
-      <svg class="hex" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27"/></svg>
-      <span>Beehive <em>El Nido</em></span>
-    </div>
-    <p>Real Street, Brgy. Buena Suerte, El Nido, Palawan · 0906 079 5912 · beehiveelnido@gmail.com</p>
-    <p class="credit">Sample site by <a href="https://trellisguild.com" target="_blank" rel="noopener">Trellis</a>. Photos from Beehive El Nido's Google listing. Reviews from Google.</p>
+  <img src="img/logo-dark.jpg" alt="Beehive El Nido logo" width="96" height="96" loading="lazy">
+  <div>
+    <p class="foot-name">Beehive El Nido</p>
+    <p>Real Street, Brgy. Buena Suerte, El Nido, Palawan</p>
+    <p><a href="tel:+639060795912">0906 079 5912</a> &nbsp;/&nbsp; <a href="mailto:beehiveelnido@gmail.com">beehiveelnido@gmail.com</a></p>
   </div>
+  <p class="foot-credit">Sample website by <a href="https://trellisguild.com" target="_blank" rel="noopener">Trellis</a>. Photos and reviews from Beehive El Nido's Google listing.</p>
 </footer>
 
-<a href="#book" class="float-cta">Book direct</a>
+<a href="#book" class="mobile-book">Book direct</a>
 
 <script src="script.js"></script>
 </body>
