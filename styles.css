@@ -61,7 +61,7 @@ blockquote, .intro-lead { font-family: var(--body); }
 .hero-call { color: #fff; text-decoration: underline; text-underline-offset: 5px; text-decoration-color: rgba(255,255,255,.5); }
 .hero-call:hover { text-decoration-color: var(--honey); }
 .hero-rating { position: absolute; z-index: 1; right: var(--pad); bottom: clamp(48px, 9vh, 96px); font-size: .9rem; color: rgba(255,255,255,.85); text-align: right; max-width: 12em; line-height: 1.35; }
-.hero-rating b { display: block; font-family: var(--display); font-weight: 500; font-size: 3.4rem; line-height: 1; color: var(--honey); margin-bottom: 6px; }
+.hero-rating b { display: block; font-family: var(--body); font-weight: 600; letter-spacing: -0.03em; font-size: 3.2rem; line-height: 1; color: var(--honey); margin-bottom: 6px; }
 
 /* load sequence (the one motion moment) */
 @media (prefers-reduced-motion: no-preference) {
@@ -154,7 +154,7 @@ blockquote, .intro-lead { font-family: var(--body); }
 .quotes blockquote { font-size: 1.12rem; line-height: 1.5; margin-bottom: 14px; }
 .quotes figcaption { font-size: .9rem; color: var(--ink-soft); }
 .reviews-score { margin-top: 48px; font-size: .95rem; color: var(--ink-soft); }
-.reviews-score b { font-family: var(--display); font-weight: 400; font-size: 1.6rem; color: var(--ink); margin-right: 4px; }
+.reviews-score b { font-family: var(--body); font-weight: 600; font-size: 1.5rem; color: var(--ink); margin-right: 4px; }
 
 /* location */
 .location { display: grid; grid-template-columns: 1fr 1.25fr; gap: clamp(32px, 6vw, 96px); align-items: stretch; padding: clamp(80px, 10vw, 140px) var(--pad); }
